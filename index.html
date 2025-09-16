@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>✨ Interactive CSS + JavaScript Experience</h1>
+    <p>Bringing Web Pages to Life with Animations & Functions</p>
+  </header>
+
+  <main>
+    <!-- Spinner Section -->
+    <section>
+      <h2>⏳ Loading Spinner</h2>
+      <div id="spinner1" class="spinner"></div>
+      <p id="loadingText1" class="loading-text">Loading...</p>
+      <button class="btn" onclick="startLoading('spinner1','loadingText1',3000,'Fetching User Data...')">Start Spinner</button>
+      <button class="btn stop" onclick="stopLoading('spinner1','loadingText1')">Stop Spinner</button>
+    </section>
+
+    <hr>
+
+    <!-- Modal Section -->
+    <section>
+      <h2>📦 Popup Modal</h2>
+      <button class="btn" onclick="openModal()">Open Modal</button>
+      <div id="myModal" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h3>I'm a Sliding & Fading Modal ✨</h3>
+          <p>This modal slides in and fades out using CSS transitions, triggered by JS.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Functions Demo -->
+    <section>
+      <h2>📚 Functions with Scope & Return Values</h2>
+      <button class="btn" onclick="showArea()">Calculate Area</button>
+      <p id="areaResult"></p>
+      <button class="btn" onclick="incrementGlobalCounter()">Increment Counter</button>
+      <p id="counterResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with ❤️ using CSS3 & JavaScript</p>
+  </footer>
+
+  <!-- ✅ load JS at the end -->
+  <script src="script.js"></script>
+</body>
+</html>
